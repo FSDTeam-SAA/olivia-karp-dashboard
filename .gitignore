@@ -42,4 +42,7 @@ next-env.d.ts
 
 # ignore postman .json
 # Olivia_Karp.postman_collection.json
+
+# env files (secrets) - restored after malware removed the rule
+!.env.example
 config.bat
